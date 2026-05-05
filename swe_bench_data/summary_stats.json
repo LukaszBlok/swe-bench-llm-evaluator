@@ -1,0 +1,8 @@
+{
+  "total_models": 131,
+  "total_tasks": 500,
+  "total_solved": 33305,
+  "avg_per_model": 254.23664122137404,
+  "max_per_model": 394,
+  "min_per_model": 2
+}
